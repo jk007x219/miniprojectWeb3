@@ -1,0 +1,20 @@
+{
+  "node": {
+    "60b0c5d7c5efc127a038f2ed54d07efccf14317078": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "loginAction",
+          "filename": "app/controllers/authController.ts"
+        }
+      },
+      "layer": {
+        "app/login/page": "action-browser"
+      },
+      "exportedName": "loginAction",
+      "filename": "app/controllers/authController.ts"
+    }
+  },
+  "edge": {}
+}

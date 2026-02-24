@@ -1,0 +1,46 @@
+datasource db {
+  provider  = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  STUDENT
+  TEACHER
+  ADMIN
+}
+
+enum Status {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model User {
+  id        String    @id @default(uuid())
+  email     String    @unique
+  name      String
+  password  String?
+  role      Role      @default(STUDENT)
+  // --- ส่วนที่เพิ่ม/แก้ไขเพื่อการ Mapping อาจารย์ที่ปรึกษา ---
+  teacherId String?   // ฟิลด์เก็บ ID ของอาจารย์ (สำหรับนิสิต)
+  teacher   User?     @relation("AdvisorRelation", fields: [teacherId], references: [id])
+  students  User[]    @relation("AdvisorRelation")
+  // --------------------------------------------------
+  projects  Project[] @relation("StudentProjects")
+  createdAt DateTime  @default(now())
+}
+
+model Project {
+  id        String   @id @default(uuid())
+  title     String
+  fileUrl   String   // เก็บ Link ไฟล์จาก Supabase Storage
+  status    Status   @default(PENDING)
+  studentId String
+  student   User     @relation("StudentProjects", fields: [studentId], references: [id])
+  feedback  String?  // อาจารย์พิมพ์สิ่งที่ต้องแก้ไขตรงนี้
+  updatedAt DateTime @updatedAt
+  createdAt DateTime @default(now())
+}

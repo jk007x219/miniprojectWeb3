@@ -1,0 +1,20 @@
+{
+  "node": {
+    "7027c25f57d68c795e457363755b5bb891903db300": {
+      "workers": {
+        "app/student/profile/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/profile/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateUserProfile",
+          "filename": "app/controllers/authController.ts"
+        }
+      },
+      "layer": {
+        "app/student/profile/page": "action-browser"
+      },
+      "exportedName": "updateUserProfile",
+      "filename": "app/controllers/authController.ts"
+    }
+  },
+  "edge": {}
+}

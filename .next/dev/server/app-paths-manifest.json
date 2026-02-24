@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/manage-users/page": "app/admin/manage-users/page.js",
+  "/admin/profile/page": "app/admin/profile/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/student/approved/page": "app/student/approved/page.js",
+  "/student/page": "app/student/page.js",
+  "/student/pending/page": "app/student/pending/page.js",
+  "/student/profile/page": "app/student/profile/page.js",
+  "/student/rejected/page": "app/student/rejected/page.js",
+  "/teacher/approved/page": "app/teacher/approved/page.js",
+  "/teacher/page": "app/teacher/page.js",
+  "/teacher/pending/page": "app/teacher/pending/page.js",
+  "/teacher/profile/page": "app/teacher/profile/page.js",
+  "/teacher/rejected/page": "app/teacher/rejected/page.js"
+}

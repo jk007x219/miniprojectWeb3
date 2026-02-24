@@ -1,0 +1,20 @@
+{
+  "node": {
+    "400b80e30b1f06ab248d89ca108ad03f0984ce5ce1": {
+      "workers": {
+        "app/admin/manage-users/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/manage-users/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "createUserWithHash",
+          "filename": "app/controllers/authController.ts"
+        }
+      },
+      "layer": {
+        "app/admin/manage-users/page": "action-browser"
+      },
+      "exportedName": "createUserWithHash",
+      "filename": "app/controllers/authController.ts"
+    }
+  },
+  "edge": {}
+}

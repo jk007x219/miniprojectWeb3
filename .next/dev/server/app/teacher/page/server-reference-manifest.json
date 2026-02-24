@@ -1,0 +1,20 @@
+{
+  "node": {
+    "70e755842a12b5578fece5c38bce91ffa1585985e7": {
+      "workers": {
+        "app/teacher/page": {
+          "moduleId": "[project]/.next-internal/server/app/teacher/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "reviewProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        }
+      },
+      "layer": {
+        "app/teacher/page": "action-browser"
+      },
+      "exportedName": "reviewProjectAction",
+      "filename": "app/controllers/projectController.ts"
+    }
+  },
+  "edge": {}
+}

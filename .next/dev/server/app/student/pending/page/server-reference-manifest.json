@@ -1,0 +1,35 @@
+{
+  "node": {
+    "707dbaff91fef8d9edb947fec489269be96f4adb3f": {
+      "workers": {
+        "app/student/pending/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/pending/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "submitProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        }
+      },
+      "layer": {
+        "app/student/pending/page": "action-browser"
+      },
+      "exportedName": "submitProjectAction",
+      "filename": "app/controllers/projectController.ts"
+    },
+    "60b3fb3aff80f124480ce927378f3b2f5fc4849cd9": {
+      "workers": {
+        "app/student/pending/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/pending/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateProjectFileAction",
+          "filename": "app/controllers/projectController.ts"
+        }
+      },
+      "layer": {
+        "app/student/pending/page": "action-browser"
+      },
+      "exportedName": "updateProjectFileAction",
+      "filename": "app/controllers/projectController.ts"
+    }
+  },
+  "edge": {}
+}

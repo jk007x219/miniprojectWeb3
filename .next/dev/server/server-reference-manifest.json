@@ -1,0 +1,173 @@
+{
+  "node": {
+    "60b0c5d7c5efc127a038f2ed54d07efccf14317078": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "loginAction",
+          "filename": "app/controllers/authController.ts"
+        }
+      },
+      "layer": {
+        "app/login/page": "action-browser"
+      },
+      "filename": "app/controllers/authController.ts",
+      "exportedName": "loginAction"
+    },
+    "400b80e30b1f06ab248d89ca108ad03f0984ce5ce1": {
+      "workers": {
+        "app/admin/manage-users/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/manage-users/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "createUserWithHash",
+          "filename": "app/controllers/authController.ts"
+        }
+      },
+      "layer": {
+        "app/admin/manage-users/page": "action-browser"
+      },
+      "filename": "app/controllers/authController.ts",
+      "exportedName": "createUserWithHash"
+    },
+    "707dbaff91fef8d9edb947fec489269be96f4adb3f": {
+      "workers": {
+        "app/student/approved/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/approved/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "submitProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/student/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "submitProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/student/pending/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/pending/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "submitProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/student/rejected/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/rejected/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "submitProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        }
+      },
+      "layer": {
+        "app/student/approved/page": "action-browser",
+        "app/student/page": "action-browser",
+        "app/student/pending/page": "action-browser",
+        "app/student/rejected/page": "action-browser"
+      },
+      "filename": "app/controllers/projectController.ts",
+      "exportedName": "submitProjectAction"
+    },
+    "60b3fb3aff80f124480ce927378f3b2f5fc4849cd9": {
+      "workers": {
+        "app/student/approved/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/approved/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateProjectFileAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/student/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateProjectFileAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/student/pending/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/pending/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateProjectFileAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/student/rejected/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/rejected/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateProjectFileAction",
+          "filename": "app/controllers/projectController.ts"
+        }
+      },
+      "layer": {
+        "app/student/approved/page": "action-browser",
+        "app/student/page": "action-browser",
+        "app/student/pending/page": "action-browser",
+        "app/student/rejected/page": "action-browser"
+      },
+      "filename": "app/controllers/projectController.ts",
+      "exportedName": "updateProjectFileAction"
+    },
+    "7027c25f57d68c795e457363755b5bb891903db300": {
+      "workers": {
+        "app/admin/profile/page": {
+          "moduleId": "[project]/.next-internal/server/app/admin/profile/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateUserProfile",
+          "filename": "app/controllers/authController.ts"
+        },
+        "app/student/profile/page": {
+          "moduleId": "[project]/.next-internal/server/app/student/profile/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateUserProfile",
+          "filename": "app/controllers/authController.ts"
+        },
+        "app/teacher/profile/page": {
+          "moduleId": "[project]/.next-internal/server/app/teacher/profile/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/authController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "updateUserProfile",
+          "filename": "app/controllers/authController.ts"
+        }
+      },
+      "layer": {
+        "app/admin/profile/page": "action-browser",
+        "app/student/profile/page": "action-browser",
+        "app/teacher/profile/page": "action-browser"
+      },
+      "filename": "app/controllers/authController.ts",
+      "exportedName": "updateUserProfile"
+    },
+    "70e755842a12b5578fece5c38bce91ffa1585985e7": {
+      "workers": {
+        "app/teacher/approved/page": {
+          "moduleId": "[project]/.next-internal/server/app/teacher/approved/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "reviewProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/teacher/page": {
+          "moduleId": "[project]/.next-internal/server/app/teacher/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "reviewProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/teacher/pending/page": {
+          "moduleId": "[project]/.next-internal/server/app/teacher/pending/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "reviewProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        },
+        "app/teacher/rejected/page": {
+          "moduleId": "[project]/.next-internal/server/app/teacher/rejected/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/controllers/projectController.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true,
+          "exportedName": "reviewProjectAction",
+          "filename": "app/controllers/projectController.ts"
+        }
+      },
+      "layer": {
+        "app/teacher/approved/page": "action-browser",
+        "app/teacher/page": "action-browser",
+        "app/teacher/pending/page": "action-browser",
+        "app/teacher/rejected/page": "action-browser"
+      },
+      "filename": "app/controllers/projectController.ts",
+      "exportedName": "reviewProjectAction"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "jGvScpT8JX266dF2A/MfAjeuvs3mwrlFktiDfEBknqw="
+}
